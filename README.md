@@ -1,5 +1,5 @@
 <div align="center">
-<img width="2986" height="1280" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/14c189f1-954f-409c-98ab-f28dc24f4639" />-->
+<img width="2986" height="1280" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/14c189f1-954f-409c-98ab-f28dc24f4639" /
 # 🔔 B12Savar — Hatırlatıcı
 
 **Basit • Hızlı • Kullanışlı**  
@@ -10,7 +10,7 @@ Günlük ilaçlarını, toplantılarını, notlarını ve özel günlerini tek b
 [![Dil Desteği](https://img.shields.io/badge/Diller-20%20Dil-black?style=for-the-badge)](#-dil-deste%C4%9Fi--languages)
 [![İndirmeler](https://img.shields.io/github/downloads/Aakons1/b12savar-hat-rlat-c-/total?style=for-the-badge&label=%C4%B0ndirme&color=222222)](https://github.com/Aakons1/b12savar-hat-rlat-c-/releases)
 
-[📥 Son Sürümü İndir (APK)](https://github.com/Aakons1/b12savar-hat-rlat-c-/releases/latest)
+[📥 Son Sürümü İndir (APK)](https://github.com/Aakons1/b12savar-hatirlatici/releases/download/v1.6/b12hatirlaticiv1.6.apk)
 
 </div>
 
