@@ -1,5 +1,5 @@
 <div align="center">
-<!--<img width="2986" height="1280" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/14c189f1-954f-409c-98ab-f28dc24f4639" />-->
+<img width="2986" height="1280" alt="Gemini_Generated_Image" src="https://github.com/user-attachments/assets/14c189f1-954f-409c-98ab-f28dc24f4639" />-->
 # 🔔 B12Savar — Hatırlatıcı
 
 **Basit • Hızlı • Kullanışlı**  
