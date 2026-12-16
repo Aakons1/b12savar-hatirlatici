@@ -11,7 +11,7 @@ Günlük ilaçlarını, toplantılarını, notlarını ve özel günlerini tek b
 [![Dil Desteği](https://img.shields.io/badge/Diller-10%20Dil-black?style=for-the-badge)](#-dil-deste%C4%9Fi--languages)
 [![İndirmeler](https://img.shields.io/github/downloads/Aakons1/b12savar-hat-rlat-c-/total?style=for-the-badge&label=%C4%B0ndirme&color=222222)](https://github.com/Aakons1/b12savar-hat-rlat-c-/releases)
 
-[📥 Son Sürümü İndir (APK)](https://github.com/Aakons1/b12savar-hatirlatici/releases/download/v1.7/b12savarhatirlaticiv1.7.apk)
+[📥 Son Sürümü İndir/Download the latest version (APK)](https://github.com/Aakons1/b12savar-hatirlatici/releases/download/v1.7/b12savarhatirlaticiv1.7.apk)
 
 </div>
 
